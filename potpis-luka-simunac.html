@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Email potpis, Luka Šimunac, MBA</title>
+<style>
+ body{margin:0;background:#f4f4f2;color:#111;font:15px/1.5 Arial,Helvetica,sans-serif;padding:32px 16px}
+ .wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+ h1{font-size:26px;margin:0}
+ .card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:22px;overflow-x:auto}
+ button{background:#dcfd03;color:#0a0a0a;border:0;border-radius:6px;padding:12px 22px;font:700 16px Arial,sans-serif;cursor:pointer}
+ button:focus-visible{outline:3px solid #0a0a0a;outline-offset:2px}
+ .ok{margin-left:12px;color:#2a6a00;font-weight:700}
+ ol{margin:6px 0 0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+ code{background:#eee;padding:1px 6px;border-radius:4px}
+ h2{font-size:17px;margin:0 0 6px}
+</style></head><body><div class="wrap">
+<h1>Tvoj email potpis, Luka</h1>
+<div class="card"><div id="sig"><table cellpadding="0" cellspacing="0" border="0" width="455" style="max-width:100%"><tr><td><img src="https://www.donut3logy.eu/email-signature/sig-info-luka-simunac.png" width="455" height="116" alt="Luka Šimunac, MBA, Owner &amp; CEO / GOF agency d.o.o, HR – 21000 Split, Poljička cesta 28a, DONUT3logy / AKK OMT" style="display:block;border:0;width:455px;max-width:100%;height:auto"></td></tr><tr><td style="padding:8px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#111111"><span style="white-space:nowrap"><img src="https://www.donut3logy.eu/email-signature/icon-phone-r.png" width="18" height="18" alt="Mob:" style="border:0;vertical-align:middle;width:18px;height:18px"> <a href="tel:+385913529071" style="color:inherit;text-decoration:underline;">+385 91 352 9071</a></span>&nbsp;&nbsp; <span style="white-space:nowrap"><img src="https://www.donut3logy.eu/email-signature/icon-mail-r.png" width="18" height="18" alt="Mail:" style="border:0;vertical-align:middle;width:18px;height:18px"> <a href="mailto:luka@gof.agency" style="color:inherit;text-decoration:underline;">luka@gof.agency</a></span>&nbsp;&nbsp; <span style="white-space:nowrap"><img src="https://www.donut3logy.eu/email-signature/icon-link-r.png" width="18" height="18" alt="Link:" style="border:0;vertical-align:middle;width:18px;height:18px"> <a href="https://linktr.ee/donut3logy" style="color:inherit;text-decoration:underline;">linktr.ee/donut3logy</a></span></td></tr><tr><td><p style="font-family:Arial,Helvetica,sans-serif;font-size:10px;line-height:14px;color:#8a8a8a;margin:14px 0 0;max-width:455px"><strong>Napomena:</strong> Ova poruka i svi privitci povjerljivi su i namijenjeni isključivo naznačenom primatelju(ima). Ukoliko niste naznačeni primatelj, molimo Vas da o tome bez odlaganja obavijestite pošiljatelja, da ne preslikavate i ne otkrivate sadržaj te da izbrišete poruku i sve privitke. Svaka neovlaštena upotreba, distribucija, reprodukcija ili priopćavanje ove poruke ili njezinih dijelova zabranjena je.</p></td></tr></table></div></div>
+<div><button id="copy">Kopiraj potpis</button><span class="ok" id="ok" role="status"></span></div>
+<div class="card"><h2>Gmail</h2><ol>
+<li>Zupčanik gore desno → <b>Prikaži sve postavke</b> → <b>Općenito</b> → <b>Potpis</b>.</li>
+<li><b>Izradi novi</b>, daj mu ime, zalijepi potpis (Ctrl/Cmd+V).</li>
+<li>Pod "Zadani potpis" odaberi ovaj potpis, pa dolje <b>Spremi promjene</b>.</li></ol></div>
+<div class="card"><h2>Outlook (novi i web)</h2><ol>
+<li>Zupčanik gore desno → <b>Račun</b> → <b>Potpisi</b>.</li>
+<li><b>Novi potpis</b>, zalijepi potpis, postavi ga kao zadani za nove poruke i odgovore, <b>Spremi</b>.</li></ol>
+<h2 style="margin-top:14px">Outlook (klasični, Windows)</h2><ol>
+<li><b>Datoteka</b> → <b>Mogućnosti</b> → <b>Pošta</b> → <b>Potpisi…</b></li>
+<li><b>Novo</b>, zalijepi potpis, odaberi ga kao zadani, <b>U redu</b>.</li></ol></div>
+</div>
+<script>
+document.getElementById("copy").addEventListener("click",function(){
+  var el=document.getElementById("sig"),r=document.createRange();r.selectNodeContents(el);
+  var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+  var ok=false;try{ok=document.execCommand("copy")}catch(e){}
+  document.getElementById("ok").textContent=ok?"Kopirano. Zalijepi u postavke potpisa.":"Označeno. Pritisni Ctrl/Cmd+C.";
+});
+</script></body></html>
